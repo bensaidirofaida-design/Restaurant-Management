@@ -1,0 +1,26 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+config/config.local.php
+
+# Runtime and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local development and dependency caches
+/vendor/
+node_modules/
+.phpunit.cache/
+
+# Temporary exports and backups
+*.sql.gz
+*.bak
+*.tmp
+
+# Local database dumps
+*.sqlite
+*.sqlite3

@@ -1,0 +1,177 @@
+ * {
+     box-sizing: border-box;
+ }
+
+ body {
+     margin: 0;
+     color: #29332f;
+     background: #fbf9f4;
+     font-family: "DM Sans", "Segoe UI", sans-serif;
+ }
+
+ #wrapper {
+     padding: 88px 16px 32px;
+ }
+
+ .header-top {
+     min-height: 64px;
+     background: #1d2b27 !important;
+     box-shadow: 0 8px 24px rgba(29, 43, 39, .16);
+ }
+
+ .navbar-brand {
+     color: #fff !important;
+     font-family: "Playfair Display", Georgia, serif;
+     font-size: 1.4rem;
+     font-weight: 700;
+ }
+
+ .navbar-brand span {
+     color: #e4ad85;
+     font-family: "DM Sans", "Segoe UI", sans-serif;
+     font-size: .75rem;
+     letter-spacing: .08em;
+     text-transform: uppercase;
+ }
+
+ .navbar-expand-lg .navbar-nav.side-nav {
+     flex-direction: column;
+ }
+
+ .side-nav .nav-link {
+     margin: 4px 10px !important;
+     padding: 11px 14px;
+     border-radius: 10px;
+     color: rgba(255, 255, 255, .82) !important;
+     font-weight: 600;
+ }
+
+ .side-nav .nav-link:hover,
+ .side-nav .nav-link:focus {
+     color: #fff !important;
+     background: rgba(255, 255, 255, .1);
+ }
+
+ .card {
+     margin-bottom: 18px;
+     border: 1px solid rgba(29, 43, 39, .07);
+     border-radius: 18px;
+     box-shadow: 0 12px 32px rgba(29, 43, 39, .07);
+ }
+
+ .card-body {
+     padding: 1.5rem;
+ }
+
+ .card-title,
+ h1,
+ h2,
+ h3,
+ h4,
+ h5 {
+     color: #1d2b27;
+     font-family: "Playfair Display", Georgia, serif;
+     font-weight: 600;
+ }
+
+ .btn {
+     border-radius: 999px;
+     font-weight: 600;
+ }
+
+ .btn-primary {
+     border-color: #bd7653;
+     background: #bd7653;
+ }
+
+ .btn-primary:hover,
+ .btn-primary:focus {
+     border-color: #a55f40;
+     background: #a55f40;
+ }
+
+ .form-control,
+ .form-select {
+     min-height: 44px;
+     border-color: #e5e0d7;
+     border-radius: 10px;
+ }
+
+ .form-control:focus,
+ .form-select:focus {
+     border-color: #bd7653;
+     box-shadow: 0 0 0 .2rem rgba(189, 118, 83, .15);
+ }
+
+ .table-responsive {
+     width: 100%;
+ }
+
+ .table {
+     margin-bottom: 0;
+ }
+
+ .table thead th {
+     color: #52605a;
+     border-top: 0;
+     font-size: .8rem;
+     letter-spacing: .04em;
+     text-transform: uppercase;
+ }
+
+ .table td,
+ .table th {
+     vertical-align: middle;
+ }
+
+ .admin-food-thumbnail {
+     width: 56px;
+     height: 56px;
+     border-radius: 10px;
+     object-fit: cover;
+ }
+
+ @media (min-width: 992px) {
+     #wrapper {
+         margin-left: 230px;
+         padding: 96px 28px 32px;
+     }
+
+     .navbar-nav.side-nav {
+         position: fixed;
+         top: 64px;
+         bottom: 0;
+         left: 0;
+         width: 230px;
+         overflow-x: hidden;
+         overflow-y: auto;
+         padding: 18px 8px 40px;
+         background: #1d2b27;
+         box-shadow: 4px 0 18px rgba(29, 43, 39, .08);
+     }
+ }
+
+ @media (max-width: 991.98px) {
+     .navbar-nav.side-nav {
+         padding-top: 10px;
+     }
+
+     #wrapper {
+         padding-top: 84px;
+     }
+ }
+
+ @media (max-width: 575.98px) {
+     #wrapper {
+         padding-right: 10px;
+         padding-left: 10px;
+     }
+
+     .card-body {
+         padding: 1.1rem;
+     }
+
+     .table {
+         min-width: 650px;
+     }
+ }
